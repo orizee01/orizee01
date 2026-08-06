@@ -104,15 +104,15 @@ Modern fullstack application with authentication, dashboard, API integrations, a
 ## 🌍 Connect With Me
 
 <p align="center">
-  <a href="https://linkedin.com/in/yourprofile">
+  <a href="linkedin.com/in/oreoluwa-ogunneye-95b104203">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
 
-  <a href="mailto:your@email.com">
+  <a href="gifttee2004@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
 
-  <a href="https://yourwebsite.com">
+  <a href="portfolio-nine-rosy-79.vercel.app">
     <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=firefox&logoColor=white"/>
   </a>
 </p>
