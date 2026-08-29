@@ -5,7 +5,7 @@
 </p>
 
 <h3 align="center">
-Fullstack Engineer | Backend Specialist | AI Automation  DevOps Enthusiast 🚀
+Fullstack Engineer | Backend Specialist | AI Automation | DevOps Enthusiast 🚀
 </h3>
 
 ---
@@ -42,7 +42,7 @@ Fullstack Engineer | Backend Specialist | AI Automation  DevOps Enthusiast 🚀
 ### AI Automation
 ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
 ![LangChain](https://img.shields.io/badge/LangChain-121212?style=for-the-badge)
-![Automation](https://img.shields.io/badge/AI-Automation-blue?style=for-the-badge)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
 
 ### DevOps & Cloud
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
