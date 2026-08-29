@@ -5,7 +5,7 @@
 </p>
 
 <h3 align="center">
-Fullstack Engineer | Backend Specialist | DevOps Enthusiast 🚀
+Fullstack Engineer | Backend Specialist | AI Automation  DevOps Enthusiast 🚀
 </h3>
 
 ---
